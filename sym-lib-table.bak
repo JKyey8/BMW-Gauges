@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ESP32")(type "KiCad")(uri "C:/Users/creep/OneDrive/Desktop/calpoly/ee 3329/esp-32-kicad-library-main/esp-32-kicad-library-main/libraries/ESP32.kicad_sym")(options "")(descr ""))
+)
